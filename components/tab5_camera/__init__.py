@@ -31,6 +31,7 @@ CONF_ON_FRAME = "on_frame"
 # Résolutions supportées
 CAMERA_RESOLUTIONS = {
     "1080P": (1920, 1080),
+    "1600x1200": (1600, 1200),
     "720P": (1280, 720),
     "VGA": (640, 480),
     "QVGA": (320, 240),
